@@ -2,7 +2,7 @@
 
 Black Liquid Glass email app for Android, by Adam.
 
-![Acem](1-acem.png)
+
 
 ## Features
 
@@ -34,3 +34,8 @@ https://toxicisherelilbro-ctrl.github.io/adam-apps/
 ## License
 
 MIT — see [LICENSE](LICENSE).
+## Screenshots
+
+| Inbox | Later | Settings |
+|---|---|---|
+| ![Inbox](1-inbox.png) | ![Later](2-later.png) | ![Settings](3-settings.png) |
